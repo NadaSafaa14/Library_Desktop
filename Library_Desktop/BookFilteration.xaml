@@ -1,0 +1,42 @@
+﻿<Page x:Class="Library_Desktop.BookFilteration"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Library_Desktop"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="BookFilteration">
+
+    <Grid Background="#FF07075F">
+
+        <StackPanel HorizontalAlignment="Center">
+            <TextBlock HorizontalAlignment="Center" FontSize="45" Margin="0,10,0,90" Text="Filter Books ❤" Foreground="White"/>
+            <ComboBox Name="category" Width="307" Margin="0,0,0,35" />
+
+            <CheckBox Name="available" Foreground="White" FontSize="16" Margin="0,0,0,25">
+                Available Books only ?
+            </CheckBox>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="0,0,0,20">
+                <RadioButton Name="A_Z" GroupName="sort" Foreground="White" Margin="0,0,20,3" FontSize="16">
+                    From A to Z
+                </RadioButton>
+                <RadioButton Name="Z_A" GroupName="sort" Foreground="White" FontSize="16">
+                    From Z to A
+                </RadioButton>
+            </StackPanel>
+
+            <Button Height="40" Width="128" Background="White" FontSize="16" Margin="0,50,0,0" Click="Button_Click" >
+                Display Books
+            </Button>
+
+
+        </StackPanel>
+        <StackPanel HorizontalAlignment="Left">
+            <Label Foreground="White" FontSize="16" Margin="0,150,0,0">Choose Category :</Label>
+            <Label Foreground="White" FontSize="16" Margin="0,25,0,0">Availability:</Label>
+            <Label Foreground="White" FontSize="16" Margin="0,15,0,0">Sort By Title :</Label>
+        </StackPanel>
+    </Grid>
+</Page>
