@@ -89,6 +89,7 @@ namespace Library_Desktop
             }
             db.SaveChanges();
             BooksDataGrid.ItemsSource = db.Books.ToList();
+            
         }
     }
 }
